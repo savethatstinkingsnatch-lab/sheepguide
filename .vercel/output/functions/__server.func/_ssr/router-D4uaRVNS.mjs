@@ -390,7 +390,7 @@ function Shell({ children }) {
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "text-xs text-muted",
-									children: "The Education Revolution Pocket Guide, Volume 29: Sheep"
+									children: "Blue and the Awesome Dudes Mini Field Guides, Volume 29: Sheep"
 								}),
 								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "text-xs text-muted",
@@ -447,7 +447,7 @@ function Shell({ children }) {
 				className: "mx-auto max-w-6xl px-4 py-12 text-sm text-muted sm:px-6",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "max-w-3xl",
-					children: "Flockstead is a field guide for learning, not a diagnosis or a feed ticket. Confirm dosing, withdrawals, and disease programs with a veterinarian. Copper in cattle or goat mineral can kill sheep. Blue and the Awesome Dudes are not responsible for illness, injury, citations, or flock loss. Part of The Education Revolution pocket guide series. Privacy: This guide does not collect your name, email, or any personal information. Your checklist marks are saved only on your own device."
+					children: "Flockstead is a field guide for learning, not a diagnosis or a feed ticket. Confirm dosing, withdrawals, and disease programs with a veterinarian. Copper in cattle or goat mineral can kill sheep. Blue and the Awesome Dudes are not responsible for illness, injury, citations, or flock loss. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect your name, email, or any personal information. Your checklist marks are saved only on your own device."
 				})
 			})
 		]

@@ -21,7 +21,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <Link to="/" className="flex min-w-0 flex-col py-1 leading-tight" onClick={() => setOpen(false)}>
             <span className="font-display text-2xl tracking-tight text-ink">Flockstead</span>
             <span className="text-xs text-muted">
-              The Education Revolution Pocket Guide, Volume 29: Sheep
+              Blue and the Awesome Dudes Mini Field Guides, Volume 29: Sheep
             </span>
             <span className="text-xs text-muted">by Blue and the Awesome Dudes</span>
           </Link>
@@ -87,7 +87,7 @@ export function Shell({ children }: { children: ReactNode }) {
           Flockstead is a field guide for learning, not a diagnosis or a feed ticket. Confirm dosing,
           withdrawals, and disease programs with a veterinarian. Copper in cattle or goat mineral can kill
           sheep. Blue and the Awesome Dudes are not responsible for illness, injury, citations, or flock
-          loss. Part of The Education Revolution pocket guide series. Privacy: This guide does not collect
+          loss. Part of the Blue and the Awesome Dudes Mini Field Guides series. Privacy: This guide does not collect
           your name, email, or any personal information. Your checklist marks are saved only on your own
           device.
         </p>
